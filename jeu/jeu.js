@@ -661,7 +661,7 @@
         const fiche = all('.fiche-row', home).map((r) => [txt(one('dt', r)).toLowerCase(), txt(one('dd', r))]);
         const pick = (label) => (fiche.find(([k]) => k.startsWith(label)) || ['', ''])[1];
         const heroTarget = fiche.length
-            ? `alternance ${pick('dipl')} en ${pick('domaine').toLowerCase()}, rentrée ${pick('rentr').toLowerCase()}, ${pick('dur')}, à ${pick('zone')}.`
+            ? `alternance en ${pick('dipl')}${pick('école') ? ` au ${pick('école')}` : ''}, rentrée ${pick('rentr').toLowerCase()}, ${pick('dur')}${pick('rythme') ? ` (${pick('rythme')})` : ''}, à ${pick('zone')}.`
             : '';
 
         return {
