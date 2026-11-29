@@ -83,11 +83,13 @@ CONTACT = ("44400 Rezé / Nantes / Angers / Cholet  •  06 61 40 29 98  •  "
 PROFIL = ("Étudiant en BTS CIEL spécialisé en cybersécurité, réseaux et administration système. Double "
           "compétence développement (BTS SIO SLAM) + infrastructure, acquise à travers 7 stages en support, "
           "configuration réseau, administration Windows Server/Linux, supervision de sécurité et développement "
-          "web. Recherche une alternance pour la Licence Administration systèmes et réseaux du Cnam Pays de la "
-          "Loire (Nantes), rentrée septembre 2027 : 1 semaine en formation, 3 semaines en entreprise.")
+          "web. Recherche une alternance de 13 mois pour la Licence informatique, spécialisation Administrateur "
+          "systèmes et réseaux sécurisés, du Cnam Pays de la Loire (Nantes), rentrée septembre 2027 : "
+          "1 semaine en formation, 3 semaines en entreprise.")
 
 FORMATION = [
-    ("2027–2028", "Licence Administration systèmes et réseaux (Bac+3, en alternance) — Cnam Pays de la Loire, Nantes"),
+    ("2027–2028", "Licence informatique, spécialisation Administrateur systèmes et réseaux sécurisés (Bac+3, "
+                  "en alternance) — Cnam Pays de la Loire, Nantes"),
     ("2025–2027", "BTS CIEL (Cybersécurité, Informatique et Réseaux, Électronique) — Lycée de l'Hyrôme, Chemillé"),
     ("2023–2025", "BTS SIO option SLAM — Lycée La Colinière, Nantes"),
     ("2020–2023", "Bac Pro Systèmes Numériques option B — Lycée François Arago, Nantes"),
